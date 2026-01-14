@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Page</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>DATA STRUCTURES VISUALIZER</h1>
+      <h2>Visualizing algorithm inefficiencies</h2>
+    </header>
+    <div class="controls">
+      <div class="dropdown">
+        <select class="algorithm-selector" id="algorithm-selector">
+          <option value="bubble-sort">Bubble Sort</option>
+          <option value="insertion-sort">Insertion Sort</option>
+          <option value="selection-sort">Selection Sort</option>
+          <option value="quick-sort">Quick Sort</option>
+          <option value="linear-search">Linear Search</option>
+          <option value="binary-search">Binary Search</option>
+        </select>
+      </div>
+      <div class="button-container">
+        <button id="start-button">Start</button>
+        <button id="new-button">New Array</button>
+        <button id="worstcase-button">Worst Case</button>
+        <div class="slider-container">
+          <label for="speed">Speed</label>
+          <div class="slider">
+            <input
+              type="range"
+              id="speed"
+              name="speed"
+              min="1"
+              max="10"
+              value="5"
+            />
+          </div>
+        </div>
+        <div class="metrics-inline">
+          <span class="metric-label">Comparisons </span>
+          <span class="metric-value" id="comparisons">0</span>
+          <span class="metric-label"> Swaps </span>
+          <span class="metric-value" id="swaps">0</span>
+        </div>
+      </div>
+    </div>
+    <div class="visualization"></div>
+    <script defer src="script.js"></script>
+  </body>
+</html>
